@@ -1,6 +1,6 @@
 ## Description <br>
 
-This is a project which demonstrates a 4-Bit ALU coded in Verilog which was made as a part of the VLSI-Design course taken by me in the Monsoon 2023 Semester. 
+This project demonstrates the design and implementation of a 4-bit Arithmetic Logic Unit (ALU) using Verilog HDL. It includes modular RTL design and functional verification through testbenches. 
 
 ### Overview
 
@@ -29,3 +29,4 @@ You might also want to look at the plots. To do that, run the following commands
 vvp adder
 gtkwave adder.vcd
 ```
+
